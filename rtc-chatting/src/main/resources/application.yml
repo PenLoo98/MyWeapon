@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: rtc-chatting
+  profiles:
+    active: local
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://${RDS_URL}:3306/rtc-db?serverTimezone=Asia/Seoul
+    username: ${RDS_USER}
+    password: ${RDS_PW}
+  jpa:
+    hibernate:
+      ddl-auto: create
+    properties:
+      hibernate:
+        format_sql: true
+  driver:
+    path: chromedriver
+  jwt:
+    secret: ${JWT_KEY}
+    token:
+      access-expiration-time: 60
+      refresh-expiration-seconds: 3600
+  data:
+    redis:
+      host: ${REDIS_URL}
+      port: 6379
+      password: ${REDIS_PASSWORD}
