@@ -1,6 +1,6 @@
-package com.myweapon.rtc_chatting.Service;
+package com.myweapon.rtc_chatting.cachetest.service;
 
-import com.myweapon.rtc_chatting.DTO.CacheTestDTO;
+import com.myweapon.rtc_chatting.cachetest.dto.CacheTestDTO;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 

@@ -14,7 +14,7 @@ spring:
     active: local
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://${RDS_URL}:3306/rtc-db?serverTimezone=Asia/Seoul
+    url: jdbc:mysql://${RDS_URL}:3306/rtcDB?serverTimezone=Asia/Seoul
     username: ${RDS_USER}
     password: ${RDS_PW}
   jpa:

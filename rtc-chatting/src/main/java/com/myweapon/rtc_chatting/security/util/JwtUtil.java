@@ -1,10 +1,9 @@
-package com.myweapon.rtc_chatting.Security;
+package com.myweapon.rtc_chatting.security.util;
 
 import com.auth0.jwt.JWT;
 import com.auth0.jwt.algorithms.Algorithm;
-import com.fasterxml.jackson.databind.ObjectMapper;
-import com.myweapon.rtc_chatting.Entity.Token;
-import com.myweapon.rtc_chatting.Repository.TokenRepository;
+import com.myweapon.rtc_chatting.security.entity.Token;
+import com.myweapon.rtc_chatting.security.repository.TokenRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;

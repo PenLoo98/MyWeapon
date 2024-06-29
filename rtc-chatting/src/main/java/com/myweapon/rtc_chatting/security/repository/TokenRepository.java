@@ -1,6 +1,6 @@
-package com.myweapon.rtc_chatting.Repository;
+package com.myweapon.rtc_chatting.security.repository;
 
-import com.myweapon.rtc_chatting.Entity.Token;
+import com.myweapon.rtc_chatting.security.entity.Token;
 import org.springframework.data.repository.CrudRepository;
 import org.springframework.stereotype.Repository;
 

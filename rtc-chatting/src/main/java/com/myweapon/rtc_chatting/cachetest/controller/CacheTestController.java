@@ -1,7 +1,7 @@
-package com.myweapon.rtc_chatting.Controller;
+package com.myweapon.rtc_chatting.cachetest.controller;
 
-import com.myweapon.rtc_chatting.DTO.CacheTestDTO;
-import com.myweapon.rtc_chatting.Service.CacheTestService;
+import com.myweapon.rtc_chatting.cachetest.dto.CacheTestDTO;
+import com.myweapon.rtc_chatting.cachetest.service.CacheTestService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.cache.annotation.Cacheable;
 import org.springframework.web.bind.annotation.GetMapping;

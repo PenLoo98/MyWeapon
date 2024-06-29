@@ -1,4 +1,4 @@
-package com.myweapon.rtc_chatting.DTO;
+package com.myweapon.rtc_chatting.cachetest.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

@@ -1,4 +1,4 @@
-package com.myweapon.rtc_chatting.Config;
+package com.myweapon.rtc_chatting.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

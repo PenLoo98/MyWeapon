@@ -1,4 +1,4 @@
-package com.myweapon.rtc_chatting.Service;
+package com.myweapon.rtc_chatting.cachetest.util;
 
 import java.util.concurrent.TimeUnit;
 import lombok.RequiredArgsConstructor;

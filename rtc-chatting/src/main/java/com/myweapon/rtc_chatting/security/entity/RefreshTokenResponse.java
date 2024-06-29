@@ -1,4 +1,4 @@
-package com.myweapon.rtc_chatting.Entity;
+package com.myweapon.rtc_chatting.security.entity;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

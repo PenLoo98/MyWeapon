@@ -45,11 +45,6 @@ dependencies {
 
 	// MySQL JDBC driver
 	implementation 'mysql:mysql-connector-java:8.0.33'
-
-	// JAXB
-	implementation 'jakarta.xml.bind:jakarta.xml.bind-api:2.3.3'
-	implementation 'com.sun.xml.bind:jaxb-impl:2.3.3'
-	implementation 'com.sun.xml.bind:jaxb-core:2.3.0.1'
 }
 
 tasks.named('test') {

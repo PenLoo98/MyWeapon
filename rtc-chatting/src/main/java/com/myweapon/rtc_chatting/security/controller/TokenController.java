@@ -1,10 +1,10 @@
-package com.myweapon.rtc_chatting.Controller;
+package com.myweapon.rtc_chatting.security.controller;
 
 
 import java.time.Instant;
 
-import com.myweapon.rtc_chatting.Entity.RefreshTokenResponse;
-import com.myweapon.rtc_chatting.Security.JwtUtil;
+import com.myweapon.rtc_chatting.security.entity.RefreshTokenResponse;
+import com.myweapon.rtc_chatting.security.util.JwtUtil;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
